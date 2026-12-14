@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách bảo mật – Timdi | Privacy Policy – Timdi</title>
+<meta name="description" content="Chính sách bảo mật thông tin của Timdi commerce. Privacy policy for Timdi commerce.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=IBM+Plex+Sans:wght@400;500&display=swap&subset=vietnamese,latin" rel="stylesheet">
+<style>
+  :root {
+    --paper: #F3F1EC;
+    --ink: #1B1F24;
+    --muted: #5C646D;
+    --rule: #D9D5CA;
+    --accent: #0F5A5A;
+    --mark: #FBEFB5;
+    --serif: "Literata", Georgia, "Times New Roman", serif;
+    --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 32px; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+    display: grid;
+    grid-template-columns: 200px minmax(0, 680px);
+    gap: 72px;
+  }
+
+  /* ---------- Sidebar ---------- */
+  .side {
+    position: sticky;
+    top: 40px;
+    align-self: start;
+    font-family: var(--sans);
+    font-size: 0.9rem;
+  }
+  .brand {
+    font-family: var(--serif);
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 28px;
+    letter-spacing: -0.01em;
+  }
+  .lang {
+    display: inline-flex;
+    border: 1px solid var(--ink);
+    border-radius: 999px;
+    padding: 3px;
+    margin-bottom: 36px;
+  }
+  .lang button {
+    font: inherit;
+    border: 0;
+    background: transparent;
+    color: var(--ink);
+    padding: 6px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .lang button[aria-pressed="true"] {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .lang button:focus-visible,
+  .toc a:focus-visible,
+  .contact a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+  .toc {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 16px;
+    border-left: 1px solid var(--rule);
+  }
+  .toc li { margin: 0 0 10px; }
+  .toc a {
+    color: var(--muted);
+    text-decoration: none;
+    display: block;
+    line-height: 1.35;
+    padding: 2px 0;
+    transition: color 0.2s ease;
+  }
+  .toc a:hover { color: var(--ink); }
+  .toc a[aria-current="true"] {
+    color: var(--accent);
+    font-weight: 500;
+    margin-left: -17px;
+    padding-left: 16px;
+    border-left: 2px solid var(--accent);
+  }
+  .toc .n {
+    font-variant-numeric: tabular-nums;
+    color: var(--accent);
+    margin-right: 6px;
+  }
+
+  /* ---------- Main ---------- */
+  main { min-width: 0; }
+  header.intro { margin-bottom: 56px; }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(2rem, 4.2vw, 2.75rem);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    margin: 0 0 16px;
+  }
+  .meta { font-family: var(--sans); font-size: 0.92rem; color: var(--muted); margin: 0; }
+  .draft {
+    margin: 28px 0 0;
+    padding: 14px 18px;
+    border-left: 3px solid var(--accent);
+    background: rgba(15, 90, 90, 0.06);
+    font-family: var(--sans);
+    font-size: 0.92rem;
+    line-height: 1.55;
+  }
+
+  section { margin: 0 0 56px; scroll-margin-top: 32px; }
+  h2 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 1.5rem;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    margin: 0 0 14px;
+  }
+  p { margin: 0 0 16px; }
+  ul { margin: 0 0 16px; padding-left: 1.2em; }
+  li { margin-bottom: 8px; }
+  strong { font-weight: 600; }
+
+  mark.ph {
+    background: var(--mark);
+    color: var(--ink);
+    padding: 0 3px;
+    border-radius: 2px;
+    font-family: var(--sans);
+    font-size: 0.92em;
+  }
+
+  a { color: var(--accent); text-underline-offset: 3px; }
+
+  .contact {
+    font-family: var(--sans);
+    font-size: 0.97rem;
+    border-top: 1px solid var(--rule);
+    padding-top: 20px;
+    margin-top: 8px;
+  }
+  .contact p { margin-bottom: 10px; }
+
+  footer {
+    margin-top: 72px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    font-family: var(--sans);
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+
+  /* ---------- Language switch ---------- */
+  body:not(.en) [data-lang="en"] { display: none !important; }
+  body.en [data-lang="vi"] { display: none !important; }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 860px) {
+    .page { grid-template-columns: 1fr; gap: 32px; padding: 32px 20px 72px; }
+    .side { position: static; }
+    .lang { margin-bottom: 20px; }
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+      border-left: 0;
+      padding: 0;
+    }
+    .toc li { margin: 0; }
+    .toc a[aria-current="true"] { margin-left: 0; padding-left: 0; border-left: 0; }
+  }
+
+  /* ---------- Motion ---------- */
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <aside class="side">
+    <p class="brand">Timdi</p>
+
+    <div class="lang" role="group" aria-label="Language / Ngôn ngữ">
+      <button type="button" id="btn-vi" aria-pressed="true">Tiếng Việt</button>
+      <button type="button" id="btn-en" aria-pressed="false">English</button>
+    </div>
+
+    <nav aria-label="Mục lục / Contents">
+      <ol class="toc">
+        <li><a href="#s1"><span class="n">1</span><span data-lang="vi">Thông tin thu thập</span><span data-lang="en">Information we collect</span></a></li>
+        <li><a href="#s2"><span class="n">2</span><span data-lang="vi">Mục đích sử dụng</span><span data-lang="en">How we use it</span></a></li>
+        <li><a href="#s3"><span class="n">3</span><span data-lang="vi">Chia sẻ với bên thứ ba</span><span data-lang="en">Sharing with third parties</span></a></li>
+        <li><a href="#s4"><span class="n">4</span><span data-lang="vi">Lưu trữ và bảo mật</span><span data-lang="en">Storage and security</span></a></li>
+        <li><a href="#s5"><span class="n">5</span><span data-lang="vi">Quyền và xóa tài khoản</span><span data-lang="en">Your rights and account deletion</span></a></li>
+        <li><a href="#s6"><span class="n">6</span><span data-lang="vi">Trẻ em và người dưới 16 tuổi</span><span data-lang="en">Children and users under 16</span></a></li>
+        <li><a href="#s7"><span class="n">7</span><span data-lang="vi">Thay đổi chính sách</span><span data-lang="en">Changes to this policy</span></a></li>
+        <li><a href="#s8"><span class="n">8</span><span data-lang="vi">Liên hệ</span><span data-lang="en">Contact</span></a></li>
+      </ol>
+    </nav>
+  </aside>
+
+  <main>
+    <header class="intro">
+      <h1>
+        <span data-lang="vi">Chính sách bảo mật thông tin</span>
+        <span data-lang="en">Privacy Policy</span>
+      </h1>
+      <p class="meta">
+        <span data-lang="vi">Cập nhật lần cuối: 14/12/2026</span>
+        <span data-lang="en">Last updated: December 14, 2026</span>
+      </p>
+      <p class="draft">
+        <span data-lang="vi">Đây là bản nháp dùng trong giai đoạn phát triển, chưa phải chính thức. Các ô được tô vàng là thông tin còn thiếu.</span>
+        <span data-lang="en">This is a development draft and not yet the official version. Highlighted fields are information still to be completed.</span>
+      </p>
+    </header>
+
+    <!-- 1 -->
+    <section id="s1">
+      <div data-lang="vi">
+        <h2>1. Thông tin chúng tôi thu thập</h2>
+        <p>Timdi commerce ("chúng tôi") cam kết tôn trọng và bảo vệ quyền riêng tư của người dùng. Chính sách này giải thích cách chúng tôi thu thập, sử dụng, lưu trữ và bảo vệ thông tin cá nhân khi bạn sử dụng ứng dụng Timdi.</p>
+        <p><strong>Thông tin tài khoản.</strong> Khi bạn đăng ký hoặc đăng nhập (bao gồm qua Google Sign-In), chúng tôi thu thập tên, địa chỉ email và ảnh đại diện. Với tài khoản người bán, nhà sản xuất hoặc nhà cung cấp, chúng tôi thu thập thêm ngày sinh, giới tính và số CCCD/CMND để xác thực danh tính (KYC) khi đăng ký.</p>
+        <p><strong>Thông tin giao dịch và giao hàng.</strong> Số điện thoại, địa chỉ nhận hàng và lịch sử đơn hàng khi bạn mua sắm. Hiện tại, thanh toán được thực hiện bằng chuyển khoản qua mã QR tài khoản của cửa hàng hoặc bằng tiền mặt khi nhận hàng. Chúng tôi không thu thập hay lưu trữ thông tin thẻ ngân hàng.</p>
+        <p><strong>Vị trí (GPS).</strong> Khi bạn cho phép, chúng tôi thu thập vị trí thiết bị để gợi ý địa chỉ giao hàng, hiển thị cửa hàng gần bạn và tính phí vận chuyển. Chúng tôi lưu lịch sử vị trí phục vụ việc giao nhận và định vị cửa hàng. Bạn có thể tắt quyền truy cập vị trí trong cài đặt thiết bị, nhưng một số tính năng có thể không hoạt động.</p>
+        <p><strong>Nội dung bạn đăng tải.</strong> Ảnh và đánh giá sản phẩm, cũng như thông tin sản phẩm khi bạn tạo sản phẩm để bán.</p>
+        <p><strong>Dữ liệu kỹ thuật và sử dụng.</strong> Thông tin thiết bị, hệ điều hành, địa chỉ IP, nhật ký lỗi và dữ liệu hành vi sử dụng ứng dụng nhằm cải thiện hiệu năng và trải nghiệm.</p>
+      </div>
+      <div data-lang="en">
+        <h2>1. Information we collect</h2>
+        <p>Timdi commerce ("we") is committed to respecting and protecting the privacy of our users. This policy explains how we collect, use, store, and protect personal information when you use the Timdi application.</p>
+        <p><strong>Account information.</strong> When you register or sign in (including through Google Sign-In), we collect your name, email address, and profile picture. For seller, manufacturer, or supplier accounts, we also collect date of birth, gender, and national ID number (CCCD/CMND) for identity verification (KYC).</p>
+        <p><strong>Transaction and delivery information.</strong> Phone number, delivery address, and order history when you make purchases. Payment is currently made by bank transfer using the store's QR code or in cash on delivery. We do not collect or store bank card information.</p>
+        <p><strong>Location (GPS).</strong> With your permission, we collect your device location to suggest delivery addresses, show stores near you, and calculate shipping fees. We store location history for delivery and store-location purposes. You can turn off location access in your device settings, though some features may not work.</p>
+        <p><strong>Content you submit.</strong> Product photos and reviews, and product information when you create listings for sale.</p>
+        <p><strong>Technical and usage data.</strong> Device information, operating system, IP address, error logs, and app usage data to improve performance and user experience.</p>
+      </div>
+    </section>
+
+    <!-- 2 -->
+    <section id="s2">
+      <div data-lang="vi">
+        <h2>2. Mục đích sử dụng thông tin</h2>
+        <p>Chúng tôi sử dụng thông tin thu thập được để:</p>
+        <ul>
+          <li>Xác thực tài khoản, duy trì đăng nhập và bảo vệ tài khoản khỏi truy cập trái phép.</li>
+          <li>Xử lý đơn hàng, thanh toán, giao nhận hàng hóa và hỗ trợ sau bán hàng.</li>
+          <li>Xác thực danh tính người bán, nhà sản xuất và nhà cung cấp theo quy định.</li>
+          <li>Gửi thông báo về trạng thái đơn hàng, cập nhật tài khoản và chương trình khuyến mãi qua thông báo đẩy trong ứng dụng.</li>
+          <li>Phân tích hành vi sử dụng và khắc phục lỗi nhằm cải thiện ứng dụng.</li>
+          <li>Phòng chống gian lận, buôn bán hàng giả, hàng nhái và các hành vi vi phạm pháp luật.</li>
+          <li>Tuân thủ nghĩa vụ pháp lý, bao gồm nghĩa vụ kế toán và thuế.</li>
+        </ul>
+      </div>
+      <div data-lang="en">
+        <h2>2. How we use your information</h2>
+        <p>We use the information we collect to:</p>
+        <ul>
+          <li>Authenticate your account, maintain your sign-in, and protect it from unauthorized access.</li>
+          <li>Process orders, payments, deliveries, and after-sales support.</li>
+          <li>Verify the identity of sellers, manufacturers, and suppliers as required.</li>
+          <li>Send order status updates, account notifications, and promotional push notifications.</li>
+          <li>Analyze usage and fix errors to improve the app.</li>
+          <li>Prevent fraud, counterfeit goods, and other unlawful activity.</li>
+          <li>Comply with legal obligations, including accounting and tax requirements.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3 -->
+    <section id="s3">
+      <div data-lang="vi">
+        <h2>3. Chia sẻ thông tin với bên thứ ba</h2>
+        <p>Chúng tôi không bán hoặc cho thuê thông tin cá nhân của bạn. Dữ liệu chỉ được chia sẻ ở mức tối thiểu cần thiết với:</p>
+        <ul>
+          <li><strong>Người bán trên Timdi.</strong> Khi bạn đặt hàng, người bán có thể xem tên, số điện thoại và địa chỉ nhận hàng của bạn để chuẩn bị và giao đơn hàng. Thông tin này chỉ hiển thị trong thời gian đơn hàng đang được xử lý và sẽ bị ẩn khỏi người bán sau khi đơn hàng hoàn thành. Người bán không được sử dụng thông tin này cho mục đích nào khác ngoài việc thực hiện đơn hàng.</li>
+          <li><strong>Nhà cung cấp hạ tầng</strong> lưu trữ, xác thực và phân tích, bao gồm Supabase (lưu trữ dữ liệu và xác thực), Google (Google Sign-In) và Google Firebase (phân tích và báo lỗi). Các đối tác này được yêu cầu bảo mật dữ liệu theo tiêu chuẩn phù hợp.</li>
+          <li><strong>Cơ quan nhà nước có thẩm quyền</strong> khi có yêu cầu hợp pháp theo quy định của pháp luật Việt Nam, đặc biệt trong các trường hợp liên quan đến buôn bán hàng giả, hàng vi phạm hoặc hoạt động trái pháp luật khác.</li>
+        </ul>
+      </div>
+      <div data-lang="en">
+        <h2>3. Sharing your information with third parties</h2>
+        <p>We do not sell or rent your personal information. Data is shared only to the minimum extent necessary with:</p>
+        <ul>
+          <li><strong>Sellers on Timdi.</strong> When you place an order, the seller can view your name, phone number, and delivery address so they can prepare and deliver the order. This information is visible to the seller only while the order is being processed and is hidden from the seller once the order is completed. Sellers may not use this information for any purpose other than fulfilling the order.</li>
+          <li><strong>Infrastructure and service providers</strong> for storage, authentication, and analytics, including Supabase (data storage and authentication), Google (Google Sign-In), and Google Firebase (analytics and crash reporting). These providers are required to protect data to appropriate security standards.</li>
+          <li><strong>Competent government authorities</strong> when there is a lawful request under Vietnamese law, particularly in cases involving counterfeit goods, prohibited products, or other unlawful activity.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4 -->
+    <section id="s4">
+      <div data-lang="vi">
+        <h2>4. Lưu trữ và bảo mật</h2>
+        <p>Dữ liệu người dùng được lưu trữ trên hệ thống máy chủ đám mây của Supabase, đặt tại Singapore, và được mã hóa khi truyền tải cũng như khi lưu trữ. Chúng tôi áp dụng kiểm soát truy cập nghiêm ngặt, giới hạn quyền truy cập dữ liệu cho nhân sự cần thiết và thường xuyên rà soát hệ thống. Dữ liệu của bạn có thể được xử lý ở nước ngoài; trong trường hợp này, chúng tôi vẫn áp dụng các biện pháp bảo vệ theo quy định của pháp luật Việt Nam.</p>
+        <p>Chúng tôi lưu trữ dữ liệu trong thời gian cần thiết để cung cấp dịch vụ và tuân thủ pháp luật. Dữ liệu đơn hàng và chứng từ kế toán được lưu trữ tối thiểu 5 theo quy định về kế toán và thuế.</p>
+      </div>
+      <div data-lang="en">
+        <h2>4. Storage and security</h2>
+        <p>User data is stored on Supabase cloud servers located in Singapore and is encrypted both in transit and at rest. We apply strict access controls, limit data access to personnel who need it, and regularly review our systems. Your data may be processed outside Vietnam; in such cases, we still apply protection measures in accordance with Vietnamese law.</p>
+        <p>We retain data for as long as necessary to provide our services and comply with the law. Order data and accounting records are retained for at least 5 years in accordance with accounting and tax regulations.</p>
+      </div>
+    </section>
+
+    <!-- 5 -->
+    <section id="s5">
+      <div data-lang="vi">
+        <h2>5. Quyền của bạn và xóa tài khoản</h2>
+        <p>Bạn có quyền:</p>
+        <ul>
+          <li>Truy cập và chỉnh sửa thông tin cá nhân trong phần cài đặt tài khoản.</li>
+          <li>Rút lại sự đồng ý cho việc thu thập vị trí hoặc truy cập thiết bị trong cài đặt điện thoại.</li>
+          <li>Nhận hoặc từ chối thông báo khuyến mãi trong cài đặt ứng dụng.</li>
+          <li>Yêu cầu xóa tài khoản và dữ liệu liên quan.</li>
+        </ul>
+        <p><strong>Xóa tài khoản.</strong> Bạn có thể xóa tài khoản trực tiếp trong ứng dụng tại mục <mark class="ph">[đường dẫn trong app]</mark>. Sau khi xóa, tài khoản sẽ được tạm ẩn trong 30 ngày để bạn có thể khôi phục. Sau thời gian này, dữ liệu cá nhân sẽ bị xóa hoặc ẩn danh, trừ dữ liệu chúng tôi phải giữ lại theo quy định pháp luật (ví dụ dữ liệu đơn hàng và kế toán) hoặc dữ liệu đang phục vụ yêu cầu của cơ quan nhà nước có thẩm quyền.</p>
+        <p>Nếu bạn không thể xóa tài khoản trong ứng dụng, hãy gửi yêu cầu qua email ở mục 8.</p>
+      </div>
+      <div data-lang="en">
+        <h2>5. Your rights and account deletion</h2>
+        <p>You have the right to:</p>
+        <ul>
+          <li>Access and edit your personal information in your account settings.</li>
+          <li>Withdraw consent for location access or device permissions in your phone settings.</li>
+          <li>Opt in or out of promotional notifications in the app settings.</li>
+          <li>Request deletion of your account and related data.</li>
+        </ul>
+        <p><strong>Deleting your account.</strong> You can delete your account directly in the app at <mark class="ph">[in-app path]</mark>. After deletion, your account is deactivated for 30 days so you can restore it. After this period, personal data is deleted or anonymized, except for data we must retain under applicable law (such as order and accounting records) or data required for requests from competent authorities.</p>
+        <p>If you cannot delete your account in the app, send a request to the email in section 8.</p>
+      </div>
+    </section>
+
+    <!-- 6 -->
+    <section id="s6">
+      <div data-lang="vi">
+        <h2>6. Trẻ em và người dưới 16 tuổi</h2>
+        <p>Ứng dụng không dành cho người dưới 16 tuổi. Chúng tôi không cố ý thu thập thông tin của người dưới 16 tuổi. Nếu phát hiện tài khoản thuộc về người dưới 16 tuổi, chúng tôi sẽ xóa tài khoản đó.</p>
+      </div>
+      <div data-lang="en">
+        <h2>6. Children and users under 16</h2>
+        <p>The app is not intended for users under 16 years old. We do not knowingly collect information from users under 16. If we discover that an account belongs to a user under 16, we will delete that account.</p>
+      </div>
+    </section>
+
+    <!-- 7 -->
+    <section id="s7">
+      <div data-lang="vi">
+        <h2>7. Thay đổi chính sách</h2>
+        <p>Chúng tôi có thể cập nhật chính sách này theo thời gian. Khi có thay đổi quan trọng, chúng tôi sẽ thông báo trong ứng dụng hoặc qua email. Việc tiếp tục sử dụng ứng dụng sau khi chính sách được cập nhật được xem là bạn đồng ý với nội dung mới.</p>
+      </div>
+      <div data-lang="en">
+        <h2>7. Changes to this policy</h2>
+        <p>We may update this policy from time to time. For significant changes, we will notify you in the app or by email. Continued use of the app after an update means you accept the revised policy.</p>
+      </div>
+    </section>
+
+    <!-- 8 -->
+    <section id="s8">
+      <div data-lang="vi">
+        <h2>8. Liên hệ</h2>
+        <p>Nếu có thắc mắc về Chính sách bảo mật, vui lòng liên hệ:</p>
+        <div class="contact">
+          <p><strong>Đơn vị vận hành:</strong> Timdi commerce, <mark class="ph">[địa chỉ trụ sở]</mark>, MST: <mark class="ph">[mã số thuế]</mark></p>
+          <p><strong>Email:</strong> <a href="mailto:hoangnh190603@gmail.com">hoangnh190603@gmail.com</a></p>
+          <p><strong>Website:</strong> <a href="https://timdi.vn">timdi.vn</a></p>
+        </div>
+      </div>
+      <div data-lang="en">
+        <h2>8. Contact</h2>
+        <p>If you have any questions about this Privacy Policy, please contact:</p>
+        <div class="contact">
+          <p><strong>Operator:</strong> Timdi commerce, <mark class="ph">[registered address]</mark>, Tax ID: <mark class="ph">[tax code]</mark></p>
+          <p><strong>Email:</strong> <a href="mailto:hoangnh190603@gmail.com">hoangnh190603@gmail.com</a></p>
+          <p><strong>Website:</strong> <a href="https://timdi.vn">timdi.vn</a></p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span data-lang="vi">© Timdi commerce. Bản nháp dành cho giai đoạn phát triển.</span>
+      <span data-lang="en">© Timdi commerce. Development draft.</span>
+    </footer>
+  </main>
+</div>
+
+<script>
+  (function () {
+    var body = document.body;
+    var btnVi = document.getElementById('btn-vi');
+    var btnEn = document.getElementById('btn-en');
+
+    function setLang(lang) {
+      var isEn = lang === 'en';
+      body.classList.toggle('en', isEn);
+      document.documentElement.lang = isEn ? 'en' : 'vi';
+      btnVi.setAttribute('aria-pressed', String(!isEn));
+      btnEn.setAttribute('aria-pressed', String(isEn));
+      try { localStorage.setItem('timdi-policy-lang', lang); } catch (e) {}
+    }
+
+    btnVi.addEventListener('click', function () { setLang('vi'); });
+    btnEn.addEventListener('click', function () { setLang('en'); });
+
+    var saved = null;
+    try { saved = localStorage.getItem('timdi-policy-lang'); } catch (e) {}
+    if (saved === 'en') setLang('en');
+
+    // Highlight the section currently in view in the sidebar
+    var links = Array.prototype.slice.call(document.querySelectorAll('.toc a'));
+    var map = {};
+    links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            links.forEach(function (a) { a.removeAttribute('aria-current'); });
+            var link = map[entry.target.id];
+            if (link) link.setAttribute('aria-current', 'true');
+          }
+        });
+      }, { rootMargin: '-35% 0px -55% 0px' });
+      document.querySelectorAll('section[id]').forEach(function (s) { io.observe(s); });
+    }
+  })();
+</script>
+</body>
+</html>
